@@ -1,6 +1,7 @@
 import time
 import colorama
 from colorama import Fore, Back, Style
+import pyfiglet
 
 print()
 print('H', end = '\r')
@@ -82,7 +83,8 @@ print('I forgot he was a', age,'year old...', end = '\nOh well...')
 
 # Nothing to say here... RIP
 
+print()
+print()
 time.sleep(1.5)
-print(Fore.WHITE)
-print(Style.DIM)
-print('You died')
+message = pyfiglet.figlet_format('GAME OVER', font = "banner3-D" )
+print(message)
