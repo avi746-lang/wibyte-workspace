@@ -15,6 +15,12 @@ time.sleep(0.15)
 print('Hello')
 time.sleep(0.5)
 print()
+
+name = input('What is your name? ')
+starter = ('Nice name, ')
+print(starter + name)
+print()
+
 print(Fore.RED + 'Are you ready', end = '\n')
 time.sleep(0.15)
 print('to be the first', end = '\n')
@@ -23,9 +29,20 @@ print('one to time-travel?', end = '\n')
 print()
 print()
 
+
 answer = input(Fore.YELLOW + 'Yes or No? ')
-age = input(Fore.YELLOW + 'How old are you? ')
-greeting = print(Fore.YELLOW + 'It\'s not your choice, so buckle up!')
+if answer.lower() == 'no':
+   print(Fore.YELLOW + 'It\'s not your choice, ', 'so buckle up!', sep = '\t') 
+
+elif answer.lower() == 'yes':
+    print('I\'m happy ', 'you are excited!', ' Let\'s go!', sep = '\t')
+
+else:
+    print('Come ', 'on!', sep = '\t')
+print()
+
+print('First, tell me you\'re age')
+age = input('How old are you? ')
 
 # Time travelling to Jesus\'s birthday, YEAR 0...
 
@@ -91,4 +108,4 @@ print()
 print()
 time.sleep(1.5)
 message = pyfiglet.figlet_format('GAME OVER', font = "banner3-D" )
-print(message)
+print(message, end = '\nAt least you tried...')
