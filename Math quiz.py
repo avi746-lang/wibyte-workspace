@@ -1,8 +1,28 @@
 import random
 
-num1 = int(input('Please give me a number\n'))
-num2 = int(input('Please give me another number\n'))
+done = False
+
+while not done:
+    try:
+        num1 = int(input('Please give me a number\n'))
+        done = True
+    
+    except:
+        print('That is an invalid input.')
+
+
+done = False
+
+while not done:
+    try:
+        num2 = int(input('Please give me another number\n'))
+        done = True
+    
+    except:
+        print('That is an invalid input.')
 # Defines num1 and num2
+# Does not allow invalid inputs
+
 
 op = random.randint(0, 2)
 print()
@@ -56,7 +76,7 @@ if choose == 2:
     num3 = random.randint(100, 1000)
     print()
     print('The number I picked is ', num3)
-# Chooses if the difficulty should be normal, or HARD
+# Picks a random difficulty
 
 op1 = random.randint(0, 2)
 op2 = random.randint(0, 1)
