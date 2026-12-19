@@ -127,7 +127,7 @@ if ans2 == 'n':
     print()
     print('Bye!')
 
-n_numbers = ans2
+n_numbers = int(num_in_qn)
 list_numbers = []
 list_ops = []
 
@@ -135,7 +135,7 @@ for kk in range(n_numbers):
     list_numbers.append(random.randint(1, 100))
 
 for kk in range(n_numbers-1):
-    list_ops.append(random.randint(0 ,1))
+    list_ops.append(op_list[random.randint(0 ,1)])
 
 print()
 print(list_numbers)
