@@ -136,9 +136,28 @@ for kk in range(n_numbers):
 
 for kk in range(n_numbers-1):
     list_ops.append(op_list[random.randint(0 ,1)])
-
 print()
-print(list_numbers)
-print(list_ops)
 
+rhs = list_numbers[0]
+for kk in range(len(list_ops)):
+    if list_ops[kk] == '+':
+        rhs = rhs + list_numbers[kk+1]
+    elif list_ops[kk] == '-':
+        rhs = rhs - list_numbers[kk+1]
 
+qn = ''
+for kk in range(n_numbers):
+    if kk <= n_numbers - 2:
+        qn = qn + str(list_numbers[kk]) + ' __ '
+    else:
+        qn = qn + str(list_numbers[kk]) + ' = ' + str(rhs) + '\n'
+
+answer = input(qn)
+
+for kk in range(n_numbers - 1):
+    if answer[kk] == list_ops[kk]:
+        if kk == n_numbers - 2:
+            print('Good job!')
+    else:
+        print('Terrible')
+        break
