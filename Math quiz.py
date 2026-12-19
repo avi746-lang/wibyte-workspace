@@ -21,7 +21,7 @@ while not done:
     except:
         print('That is an invalid input.')
 # Defines num1 and num2
-# Does not allow invalid inputs
+# Does not allow invalid inputs using try and except
 
 
 op = random.randint(0, 2)
@@ -54,8 +54,9 @@ else:
     print('Pathetic')
     print('The correct answer is', op_list[op])
 # Decides if you're answer is correct, or terrible
-print()
+# Gives you correct answer if wrong
 
+print()
 print('Lets make it harder...by adding another number!')
 
 choose = random.randint(0, 2)
@@ -77,6 +78,7 @@ if choose == 2:
     print()
     print('The number I picked is ', num3)
 # Picks a random difficulty
+# 1 in 3 chance to be HARD
 
 op1 = random.randint(0, 2)
 op2 = random.randint(0, 1)
@@ -98,8 +100,8 @@ if op2 == 0:
 if op2 == 1:
     rhs = rhs - num3
 # Tells what rhs means
-print()
 
+print()
 print('Can you tell me the missing operators?\n')
 qn = str(num1) + ' __ ' + str(num2) + ' __ ' + str(num3) + ' = ' + str(rhs) + '\n'
 ans = input(qn)
@@ -111,3 +113,32 @@ if ans[0] == op_list[op1] and ans[1] == op_list[op2]:
 else:
     print('Terrible')
     print('The correct answer is', op_list[op1] + op_list[op2])
+# Decides if you're answer is correct, or terrible
+# Gives you correct answer if wrong
+
+ans2 = input('Do you want to continue? (y/n)\n')
+# Asks if you want to continue
+
+if ans2 == 'y':
+    print()
+    num_in_qn = input('Pick a random number from 4-10\n')
+
+if ans2 == 'n':
+    print()
+    print('Bye!')
+
+n_numbers = ans2
+list_numbers = []
+list_ops = []
+
+for kk in range(n_numbers):
+    list_numbers.append(random.randint(1, 100))
+
+for kk in range(n_numbers-1):
+    list_ops.append(random.randint(0 ,1))
+
+print()
+print(list_numbers)
+print(list_ops)
+
+
